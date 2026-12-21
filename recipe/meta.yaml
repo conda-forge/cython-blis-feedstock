@@ -13,7 +13,7 @@ source:
     folder: tests
 
 build:
-  number: 0
+  number: 1
   # if you care about ppc, please debug the failures
   skip: true  # [ppc64le]
 
